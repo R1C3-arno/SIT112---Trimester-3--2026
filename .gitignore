@@ -1,0 +1,12 @@
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.zip
+activate_jupyter&venv.bat
+Report/
+claude report/
+claude report/
