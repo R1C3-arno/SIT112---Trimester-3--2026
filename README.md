@@ -1,7 +1,7 @@
 # SIT112 - Trimester 3, 2026
 
-**Student name:** `**HOANG QUOC ANH LE**`
-**Student ID:** `**226509416**`
+**Student name:** **`HOANG QUOC ANH LE`**\
+**Student ID:** **`226509416`**
 
 ## Note for the marker / professor
 
